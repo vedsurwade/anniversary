@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Happy 30 Months 💖</title>
+
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+  }
+
+  .page {
+    display: none;
+    max-width: 800px;
+    padding: 20px;
+  }
+
+  .page.active {
+    display: block;
+  }
+
+  h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+  }
+
+  p {
+    font-size: 18px;
+    line-height: 1.7;
+  }
+
+  button {
+    margin-top: 30px;
+    padding: 12px 26px;
+    font-size: 18px;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+    background: white;
+    color: #ff4f7b;
+    font-weight: bold;
+  }
+
+  button:hover {
+    background: #ffe1ea;
+  }
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <h1>Happy 30 Months Kashuu 💖</h1>
+  <button onclick="goToPage(2)">Click here for special message 💌</button>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <h1>For You 💕</h1>
+  <p>
+    I fell in love with you and then I realized I had been in love with you long before I knew it...<br><br>
+
+    You were like a dream, a vision of what I wanted to have and never could.  
+    It was the way you laughed, the way you spoke, the way you made everything feel like it could be perfect.<br><br>
+
+    I hope you know there isn't anyone out there that gets my attention the way you do.  
+    I'm all in for you.<br><br>
+
+    There isn't anyone who can keep me up all night and have me thinking about them the entire day the way I do for you...<br><br>
+
+    I say this every time — THANK YOU FOR COMING IN MY LIFE MAJHI SONPARI 🩷<br><br>
+
+    I LOVE YOU 🩷  
+    and HAPPY 30 MONTHS KASHUUUU 💓
+  </p>
+</div>
+
+<script>
+  function goToPage(pageNumber) {
+    document.querySelectorAll('.page').forEach(page => {
+      page.classList.remove('active');
+    });
+    document.getElementById('page' + pageNumber).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
